@@ -1,58 +1,68 @@
-# Hi, I'm Samet Baştürk 👋
+# Hi there, I'm Samet Baştürk 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/sametbasturk/) 
-[![Email](https://img.shields.io/badge/Email-samet.basturkk%40outlook.com-blue?style=flat&logo=gmail)](mailto:samet.basturkk@outlook.com)
-
----
-
-## 🚀 About Me
-I'm a passionate Software Developer experienced in building robust backend systems and cross-platform applications. I thrive on solving complex challenges and delivering reliable, scalable solutions for real-world problems.
-
-- 🌍 Based in Roseville, CA
-- 🎓 BSc in Computer Science from Wyższa Szkoła Przedsiębiorczości i Administracji w Lublinie
-- 💻 Currently developing high-performance POS and event-driven systems
+<a href="https://www.linkedin.com/in/sametbasturk/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:samet.basturkk@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email"/>
+</a>
 
 ---
 
-## 🛠️ Core Skills
-- **Languages & Frameworks:** Java, Spring Boot, Node.js, Express.js, React.js, Electron.js, HTML, CSS, JavaScript
-- **DevOps & Databases:** Docker, PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, ElasticSearch, Kibana, Git
-- **Testing & Security:** JUnit, Mockito, Selenium, Puppeteer, Keycloak, RESTful API design
-- **Other:** Ubuntu Server, Cloudflare, OOP, JSON
+### 🚀 **A Little About Me**
+
+> I'm a software developer who enjoys creating strong and reliable computer systems. I love solving hard problems and building useful apps that work well on any device. My goal is always to make technology that helps with real-world needs.
+
+-   🌍 **Based in:** Roseville, California
+-   🎓 **Education:** BSc in Computer Science
+-   💻 **Focus:** High-speed systems for businesses and stores
 
 ---
 
-## 🌟 Featured Projects
+### 🛠️ **My Tech Toolbox**
 
-### [Image-Minifier-API](https://github.com/SametBasturkk/Image-Minifier-API)
-API for intelligent image compression—built with Spring Boot, designed for high efficiency and scalability.
+Here are some of the tools and technologies I work with:
 
-### [hashcat-mask](https://github.com/SametBasturkk/hashcat-mask)
-Custom tools for password recovery and security research using mask generation with Hashcat.
-
-### [Secure-Copy-Protocol](https://github.com/SametBasturkk/Secure-Copy-Protocol)
-A protocol implementation for secure file transfers, prioritizing encryption and reliability.
-
----
-
-## 📜 Certifications
-- Introduction to Cybersecurity (CISCO)
-- CCNA: Introduction to Networks (CISCO)
-- Cybersecurity Essentials (CISCO)
+| Category                  | Skills                                                                               |
+| :------------------------ | :----------------------------------------------------------------------------------- |
+| **💻 Languages & Code** | `Java` `Spring Boot` `Node.js` `JavaScript` `HTML` `CSS` `React.js` `Electron.js`    |
+| **🗃️ Databases & DevOps** | `Docker` `PostgreSQL` `MongoDB` `Redis` `Kafka` `RabbitMQ` `ElasticSearch` `Git`     |
+| **🛡️ Testing & Security** | `JUnit` `Mockito` `Selenium` `Puppeteer` `Keycloak` `RESTful APIs`                     |
+| **⚙️ Other Skills** | `Ubuntu Server` `Cloudflare` `Object-Oriented Programming (OOP)` `JSON`              |
 
 ---
 
-## 🌍 Languages
-- Turkish (Native)
-- English (C1)
-- Dutch (A2)
+### 🌟 **Featured Projects**
+
+Here are a few projects I'm proud of:
+
+#### **🚀 [Image-Minifier-API](https://github.com/SametBasturkk/Image-Minifier-API)**
+> A smart tool I built to make image files smaller. It's designed to be very fast and can handle a lot of images at the same time.
+
+#### **🔑 [hashcat-mask](https://github.com/SametBasturkk/hashcat-mask)**
+> Custom tools I created to help with password recovery and to research computer security methods.
+
+#### **📦 [Secure-Copy-Protocol](https://github.com/SametBasturkk/Secure-Copy-Protocol)**
+> A safe way to send files between computers. My main goals were to keep the files private and make sure they always arrive correctly.
 
 ---
 
-## 👀 Fun Facts
-- 🏎️ I love go-kart racing!
-- 🛠️ Big fan of DIY home tech projects.
+### 📜 **Certificates & Learning**
+
+-   🏅 Introduction to Cybersecurity (CISCO)
+-   🏅 CCNA: Introduction to Networks (CISCO)
+-   🏅 Cybersecurity Essentials (CISCO)
 
 ---
 
-_References available upon request._
+### 😄 **More About Me**
+
+| Languages I Speak         | Fun Facts                                                |
+| :------------------------ | :------------------------------------------------------- |
+| 🇹🇷 Turkish (Native)     | 🏎️ I love the thrill of go-kart racing!                  |
+| 🇬🇧 English (C1)         | 🛠️ I enjoy building my own tech projects at home.        |
+| 🇳🇱 Dutch (A2)           |                                                          |
+
+---
+
+_References are available if you ask for them._
